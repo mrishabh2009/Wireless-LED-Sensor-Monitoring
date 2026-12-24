@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="ESP32-based wireless LED control and real-time sensor monitoring using Blynk and Wi-Fi.">
+  <title>ESP32 | Wireless LED & Sensor Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home"><span class="brand-icon">E</span> ESP32 PROJECT</a>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#demo">Demo</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/mrishabh2009/Wireless-LED-Sensor-Monitoring" target="_blank" rel="noopener">View GitHub ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> IOT · EMBEDDED SYSTEMS · ESP32</div>
+        <h1>Smart Control.<br><span>Connected</span> Monitoring.</h1>
+        <p class="hero-description">
+          A Wi-Fi-enabled ESP32 project that lets you control an LED
+          remotely and monitor temperature and humidity through the
+          Blynk mobile dashboard.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#demo">Explore the Demo ↘</a>
+          <a class="button secondary" href="https://github.com/mrishabh2009/Wireless-LED-Sensor-Monitoring" target="_blank" rel="noopener">Explore Source Code ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span>ESP32</span><span>DHT22</span><span>BLYNK</span><span>WI-FI</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="chip-card">
+          <div class="chip-top"><span>ESP32</span><span class="live"><i></i> ONLINE IN SIMULATION</span></div>
+          <div class="chip-symbol">ESP<span>32</span></div>
+          <div class="chip-lines"><span></span><span></span><span></span><span></span></div>
+          <div class="chip-bottom"><span>WIRELESS CONNECTIVITY</span><span>2.4 GHz</span></div>
+        </div>
+        <div class="float-card temp-card"><span>Temperature</span><strong>-- °C</strong><small>DHT22 sensor</small></div>
+        <div class="float-card humidity-card"><span>Humidity</span><strong>-- %</strong><small>DHT22 sensor</small></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>01</strong><span>ESP32 Controller</span></div>
+      <div><strong>02</strong><span>Sensor Readings</span></div>
+      <div><strong>03</strong><span>Remote LED Control</span></div>
+      <div><strong>04</strong><span>Blynk Dashboard</span></div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="section-heading">
+        <span class="section-tag">01 / OVERVIEW</span>
+        <h2>About the project</h2>
+        <p>A compact IoT system connecting embedded hardware with a mobile interface.</p>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-copy">
+          <h3>Bringing everyday devices online.</h3>
+          <p>The ESP32 connects to a Wi-Fi network and communicates with the Blynk IoT platform. Users can operate an LED remotely while the DHT22 sensor provides temperature and humidity readings.</p>
+          <p>This project was developed and demonstrated using the Wokwi online simulator.</p>
+        </div>
+        <div class="info-panel">
+          <div><span>Microcontroller</span><strong>ESP32</strong></div>
+          <div><span>Sensor</span><strong>DHT22</strong></div>
+          <div><span>Connectivity</span><strong>Wi-Fi</strong></div>
+          <div><span>IoT Platform</span><strong>Blynk</strong></div>
+          <div><span>Simulation</span><strong>Wokwi</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-heading">
+        <span class="section-tag">02 / CAPABILITIES</span>
+        <h2>What it can do</h2>
+        <p>Three core functions working together in one connected system.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3>Wireless LED Control</h3><p>Switch the connected LED ON or OFF remotely using the Blynk mobile interface.</p><span>VIRTUAL PIN · V0</span></article>
+        <article class="feature-card"><div class="feature-icon">◉</div><h3>Temperature Monitoring</h3><p>Read temperature measurements from the DHT22 sensor and send them to the dashboard.</p><span>VIRTUAL PIN · V1</span></article>
+        <article class="feature-card"><div class="feature-icon">◌</div><h3>Humidity Monitoring</h3><p>Monitor environmental humidity through sensor readings displayed in Blynk.</p><span>VIRTUAL PIN · V2</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="hardware">
+      <div class="section-heading">
+        <span class="section-tag">03 / SYSTEM DESIGN</span>
+        <h2>Hardware & connections</h2>
+        <p>The main components and their connections in the simulation.</p>
+      </div>
+      <div class="hardware-grid">
+        <div class="hardware-image"><img src="media/screenshots/wokwi-circuit.png" alt="Wokwi ESP32 circuit simulation" loading="lazy"></div>
+        <div class="connection-panel">
+          <h3>Pin configuration</h3>
+          <div class="connection-row"><span>ESP32 GPIO 15</span><b>DHT22 DATA</b></div>
+          <div class="connection-row"><span>ESP32 GPIO 23</span><b>LED</b></div>
+          <div class="connection-row"><span>ESP32 3V3</span><b>DHT22 VCC</b></div>
+          <div class="connection-row"><span>ESP32 GND</span><b>Common GND</b></div>
+          <p class="note">Refer to the circuit image for the complete simulated wiring.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dashboard-section">
+      <div class="section-heading">
+        <span class="section-tag">04 / MOBILE INTERFACE</span>
+        <h2>The Blynk dashboard</h2>
+        <p>A mobile interface for controlling the LED and viewing sensor data.</p>
+      </div>
+      <div class="dashboard-image"><img src="media/screenshots/blynk-dashboard-redacted.png" alt="Blynk mobile dashboard screenshot" loading="lazy"></div>
+    </section>
+
+    <section class="section demo-section" id="demo">
+      <div class="section-heading">
+        <span class="section-tag">05 / PROJECT DEMONSTRATION</span>
+        <h2>See it in action</h2>
+        <p>Watch the recorded demonstration of the ESP32 and Blynk simulation.</p>
+      </div>
+      <div class="video-frame">
+        <video controls preload="metadata" poster="media/screenshots/wokwi-circuit.png">
+          <source src="media/video/ESP32_Blynk_Demo_Redacted_v2.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+      </div>
+      <p class="demo-caption">Recorded project demonstration · Wokwi simulation</p>
+    </section>
+
+    <section class="section workflow-section">
+      <div class="section-heading">
+        <span class="section-tag">06 / HOW IT WORKS</span>
+        <h2>From sensor to screen</h2>
+      </div>
+      <div class="workflow">
+        <div><b>01</b><h3>Sense</h3><p>DHT22 measures temperature and humidity.</p></div>
+        <div><b>02</b><h3>Process</h3><p>ESP32 reads sensor values and handles LED commands.</p></div>
+        <div><b>03</b><h3>Connect</h3><p>ESP32 communicates through Wi-Fi and Blynk.</p></div>
+        <div><b>04</b><h3>Monitor</h3><p>The mobile dashboard displays readings and LED status.</p></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <span class="section-tag">EXPLORE THE BUILD</span>
+      <h2>Curious about the code?</h2>
+      <p>Explore the source code, project report, and complete documentation on GitHub.</p>
+      <a class="button primary" href="https://github.com/mrishabh2009/Wireless-LED-Sensor-Monitoring" target="_blank" rel="noopener">Open GitHub Repository ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-icon">E</span> ESP32 PROJECT</a><span>Built as an IoT learning project · 2026</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
