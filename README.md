@@ -2,6 +2,21 @@
 
 An IoT project using an ESP32, DHT22 sensor and Blynk mobile dashboard to control an LED wirelessly and monitor temperature and humidity. The circuit and firmware are demonstrated in Wokwi.
 
+## Project Demonstration
+
+**[Watch the 44-second project demonstration](media/video/ESP32_Blynk_Demo_Redacted_v2.mp4)**
+
+## Screenshots
+
+### Wokwi circuit
+![ESP32, LED and DHT22 circuit](media/screenshots/wokwi-circuit.png)
+
+### Running simulation
+![Wokwi simulation showing the LED and sensor readings](media/screenshots/wokwi-simulation-redacted.png)
+
+### Blynk dashboard
+![Blynk dashboard with LED control, temperature and humidity](media/screenshots/blynk-dashboard-redacted.png)
+
 ## Features
 - Wireless LED ON/OFF control from the Blynk app.
 - Temperature and humidity monitoring using DHT22.
@@ -57,8 +72,15 @@ Never commit your Blynk Auth Token or other private credentials to a public repo
 ├── README.md
 ├── src/
 │   └── main.ino
-└── docs/
-    └── PROJECT_REPORT.md
+├── docs/
+│   └── PROJECT_REPORT.md
+└── media/
+    ├── screenshots/
+    │   ├── wokwi-circuit.png
+    │   ├── wokwi-simulation-redacted.png
+    │   └── blynk-dashboard-redacted.png
+    └── video/
+        └── ESP32_Blynk_Demo_Redacted_v2.mp4
 ```
 
 ## Note
